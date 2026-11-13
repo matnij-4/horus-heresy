@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3129-da35-55e0-642d" name="Mech Library" revision="60" battleScribeVersion="2.03" library="true" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="67" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="3129-da35-55e0-642d" name="Mech Library" revision="61" battleScribeVersion="2.03" library="true" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="67" type="catalogue">
   <categoryEntries>
     <categoryEntry id="4086-0589-f010-e688" name="Titan Legion Min Troop/LoW" hidden="false"/>
     <categoryEntry id="57a1-ae47-ff1b-36e4" name="Cybertheurgist" publicationId="bde1-6db1-163b-3b76" page="92-96" hidden="false"/>
@@ -2278,6 +2278,137 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
       <entryLinks>
         <entryLink import="true" name="Heedless Slaughter (Unit)" hidden="false" type="selectionEntry" id="530e-7511-951c-ef26" targetId="7282-cf21-e30d-73fe"/>
       </entryLinks>
+    </selectionEntry>
+    <selectionEntry id="ing-qmoirax-unit-0001" name="Questoris Knight Moirax Talon" publicationId="b8c9-0d1e-2f3a-4b5c-6d7e8f9a0b1c" page="71" hidden="false" collective="false" import="true" type="unit">
+      <constraints>
+        <constraint field="selections" scope="force" value="3" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="ing-qmoirax-unit-0001-force-max" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="ing-qmoirax-unit-0001-ss" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry id="ing-qmoirax-model-0001" name="Questoris Knight Moirax" publicationId="b8c9-0d1e-2f3a-4b5c-6d7e8f9a0b1c" page="71" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-min" type="min"/>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-max" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="ing-qmoirax-model-0001-profile" name="Questoris Knight Moirax" publicationId="b8c9-0d1e-2f3a-4b5c-6d7e8f9a0b1c" page="71" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Armiger</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">7</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">7</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">6</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">8</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="ing-qmoirax-model-0001-greuso" name="Greuso Protocol" publicationId="bde1-6db1-163b-3b76" page="105" hidden="false" typeId="90b9-7fab-87db-aed3" typeName="Reactions">
+              <characteristics>
+                <characteristic name="Description" typeId="c627-4637-8de5-65fb">This Advanced Reaction may be made whenever an enemy unit declares a Charge targeting a friendly unit with the Automata Unit Type or Knight Unit Sub-type which is within 12&quot; of another friendly unit that includes at least one model with the Greuso Protocol special rule and is not itself locked in combat. The unit with the Greuso Protocol special rule may make a Shooting Attack, targeting the unit that triggered this Reaction and following all the usual rules for Shooting Attacks. A unit that makes a Shooting Attack as part of a Greuso Protocol Reaction may not make any attacks indirectly (without line of sight) including weapons with the Barrage special rule or other weapons or special rules that otherwise ignore line of sight, and Vehicles may only fire Defensive Weapons. Template weapons used as part of a Greuso Protocol Reaction use the Wall of Death rule instead of firing normally. The unit targeted by the Greuso Protocol Reaction may not take Cover Saves against Wounds inflicted as part of that Reaction.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule id="ing-qmoirax-model-0001-greuso-rule" name="Greuso Protocol" publicationId="bde1-6db1-163b-3b76" page="105" hidden="false">
+              <description>A unit that includes one or more models with this special rule may make use of the Greuso Protocol Advanced Reaction.</description>
+            </rule>
+          </rules>
+          <infoLinks>
+            <infoLink id="ing-qmoirax-model-0001-armiger" name="Armiger Unit-Type" hidden="false" targetId="53f7-6b93-cc7a-b976" type="rule"/>
+            <infoLink id="ing-qmoirax-model-0001-stubborn" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+            <infoLink id="ing-qmoirax-model-0001-fleet" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="ing-qmoirax-model-0001-nv" name="Night Vision" hidden="false" targetId="683e-b4f2-f032-d31b" type="rule"/>
+            <infoLink id="ing-qmoirax-model-0001-talon" name="Armiger and Moirax Talons" hidden="false" targetId="d840-fbd0-352e-b33e" type="rule"/>
+            <infoLink id="ing-qmoirax-model-0001-mtc" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
+            <infoLink id="ing-qmoirax-model-0001-ss" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="ing-qmoirax-model-0001-veug" name="May exchange its Volkite Veuglaire for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="ing-qmoirax-model-0001-veug-def">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-veug-min" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-veug-max" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ing-qmoirax-model-0001-veug-claw" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry"/>
+                <entryLink id="ing-qmoirax-model-0001-veug-lock" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-veug-cbc" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-veug-grav" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-veug-def" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="ing-qmoirax-model-0001-claw" name="May exchange its Siege Claw with In-Built Irad-Cleanser for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="ing-qmoirax-model-0001-claw-def">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-claw-min" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-claw-max" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ing-qmoirax-model-0001-claw-def" name="Siege Claw with In-Built Irad-Cleanser" hidden="false" collective="false" import="true" targetId="6a06-cbf5-fbbf-85fe" type="selectionEntry"/>
+                <entryLink id="ing-qmoirax-model-0001-claw-lock" name="Lightning Lock" hidden="false" collective="false" import="true" targetId="dd74-951d-8540-5ea1" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-claw-cbc" name="Conversion Beam Cannon" hidden="false" collective="false" import="true" targetId="5775-0d94-8e13-8c1f" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-claw-grav" name="Graviton Pulsar" hidden="false" collective="false" import="true" targetId="115a-86e7-896f-b872" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ing-qmoirax-model-0001-claw-veug" name="Volkite Veuglaire" hidden="false" collective="false" import="true" targetId="0dd0-0edf-9526-cc6b" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="ing-qmoirax-model-0001-ionic" name="Ionic Deflector" hidden="false" collective="false" import="true" targetId="c587-8d02-aaba-ce19" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-ionic-min" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-ionic-max" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="ing-qmoirax-model-0001-rad" name="Rad Furnace" hidden="false" collective="false" import="true" targetId="18da-a26c-bdd4-8a5f" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-rad-min" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ing-qmoirax-model-0001-rad-max" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="225"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink targetId="41ff-7fc9-d4a0-da2" id="ing-qmoirax-model-0001-armcat" name="Armiger Unit Type" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
     </selectionEntry>
     <selectionEntry id="f971-ef52-5344-0b26" name="Knight Acheron" publicationId="bde1-6db1-163b-3b76" page="82" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
